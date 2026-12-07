@@ -68,7 +68,7 @@ import com.qualcomm.robotcore.util.Range;
 @Disabled
 public class ConceptExternalHardwareClass extends LinearOpMode {
     //test
-    
+
     // Create a RobotHardware object to be used to access robot hardware.
     // Prefix any hardware functions with "robot." to access this class.
     RobotHardware   robot       = new RobotHardware(this);
