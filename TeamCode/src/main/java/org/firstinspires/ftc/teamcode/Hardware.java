@@ -4,7 +4,9 @@ package org.firstinspires.ftc.teamcode;
 import com.qualcomm.robotcore.hardware.DcMotor;
 import com.qualcomm.robotcore.hardware.DcMotorEx;
 //import com.qualcomm.robotcore.hardware.DcMotorSimple;
+import com.qualcomm.robotcore.hardware.DcMotorSimple;
 import com.qualcomm.robotcore.hardware.HardwareMap;
+import com.qualcomm.robotcore.hardware.Servo;
 //import com.qualcomm.robotcore.hardware.Servo;
 
 public class Hardware{
@@ -34,7 +36,7 @@ public class Hardware{
         // Set direction of the motor. Set direction to REVERSE if using AndyMark motors
         //frontLeftMotor.setDirection(DcMotorEx.Direction.REVERSE);
         //backLeftMotor.setDirection(DcMotorEx.Direction.REVERSE);
-        frontRightMotor.setDirection(DcMotorEx.Direction.REVERSE);
+        //frontRightMotor.setDirection(DcMotorEx.Direction.REVERSE);
         //backRightMotor.setDirection(DcMotorEx.Direction.REVERSE);
 
         // Set all motors to zero power so they start turned off
